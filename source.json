@@ -16,6 +16,13 @@
       "tintColor": "7057D9",
       "versions": [
         {
+          "version": "0.1.1009",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1009/BCD.ipa",
+          "size": 239668237,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.1005",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1005/BCD.ipa",
